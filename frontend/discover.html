@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Discover | Gather & Graze</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main class="page-wrap discover">
+      <div class="page-title">
+        <span class="eyebrow">YOUR DAILY INSPIRATION</span>
+        <h1>What shall we <em>cook today?</em></h1>
+        <p>
+          Explore a new meal, or find something with ingredients you already
+          have.
+        </p>
+      </div>
+      <section class="daily-panel">
+        <div id="daily-card" aria-live="polite">Loading recommendations…</div>
+        <div class="daily-controls">
+          <button id="daily-prev" class="btn btn-outline">Previous</button
+          ><span id="daily-count"></span
+          ><button id="daily-next" class="btn btn-primary">Next meal</button>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Find your next meal</h2>
+        <form action="recipes.html" class="filter-bar">
+          <input
+            name="ingredient"
+            placeholder="Search ingredients or recipes"
+            aria-label="Search ingredients"
+          /><button class="btn btn-primary">Search</button>
+        </form>
+        <h3>Popular ingredients</h3>
+        <div id="ingredient-pills" class="category-pills"></div>
+        <h3>Categories</h3>
+        <div id="discover-categories" class="category-pills"></div>
+        <h3>Cuisines around the world</h3>
+        <div id="discover-areas" class="category-pills"></div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+    <script src="discover.js"></script>
+  </body>
+</html>
