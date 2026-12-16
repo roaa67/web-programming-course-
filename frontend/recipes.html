@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Explore Recipes | Gather & Graze</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main class="page-wrap">
+      <div class="page-title">
+        <span class="eyebrow">THE RECIPE COLLECTION</span>
+        <h1>Find your next <em>favourite.</em></h1>
+        <p>Something simple, something special, something just right.</p>
+      </div>
+      <div class="filter-bar">
+        <input
+          id="search-input"
+          aria-label="Search recipes"
+          type="search"
+          placeholder="Search recipes, chefs or cuisines…"
+        /><select id="category-filter" aria-label="Category">
+          <option value="">All categories</option>
+          <option>Breakfast</option>
+          <option>Chicken</option>
+          <option>Vegetarian</option>
+          <option>Seafood</option>
+          <option>Beef</option></select
+        ><select id="area-filter" aria-label="Cuisine">
+          <option value="">All cuisines</option>
+          <option>Italian</option>
+          <option>American</option>
+          <option>Greek</option>
+          <option>Japanese</option>
+          <option>Mexican</option>
+          <option>Middle Eastern</option></select
+        ><button class="btn btn-primary" id="filter-button">
+          Find recipes
+        </button>
+      </div>
+      <label class="saved-filter"
+        ><input type="checkbox" id="only-favorites" /> Saved recipes only</label
+      >
+      <div id="recipes-grid" class="recipe-grid"></div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
