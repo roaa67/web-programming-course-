@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chef community | Gather & Graze</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main class="page-wrap">
+      <div class="page-title">
+        <span class="eyebrow">COOK TOGETHER</span>
+        <h1>Meet the <em>creators.</em></h1>
+        <p>Discover cooks and share your own recipes.</p>
+      </div>
+      <div class="manage-layout">
+        <section class="form-card">
+          <h2>Your account</h2>
+          <form id="account">
+            <label>Name (registration)<input name="name" /></label
+            ><label>Email<input name="email" type="email" required /></label
+            ><label
+              >Password<input
+                name="password"
+                type="password"
+                required
+                minlength="8" /></label
+            ><label
+              >Account type<select name="role">
+                <option value="member">Food lover</option>
+                <option value="creator">Content creator</option>
+              </select></label
+            ><label>Bio<textarea name="bio"></textarea></label
+            ><button class="btn btn-primary" value="register">Register</button>
+            <button class="btn btn-outline" value="login">Sign in</button>
+          </form>
+          <p id="account-status"></p>
+          <button id="logout" class="btn btn-outline" hidden>Sign out</button>
+        </section>
+        <section>
+          <h2>Find a chef</h2>
+          <input
+            id="chef-search"
+            placeholder="Search chef names"
+            aria-label="Search chef names"
+          />
+          <div id="chef-list"></div>
+        </section>
+      </div>
+      <form id="publish" class="form-card" hidden>
+        <h2>Publish a recipe</h2>
+        <label>Name<input name="name" required /></label>
+        <div class="form-row">
+          <label>Category<input name="category" required /></label
+          ><label>Cuisine<input name="area" required /></label>
+        </div>
+        <div class="form-row">
+          <label
+            >Minutes<input
+              name="cookingTime"
+              type="number"
+              min="1"
+              required /></label
+          ><label
+            >Calories per serving<input name="calories" type="number" min="0"
+          /></label>
+        </div>
+        <label>Photo URL<input name="image" type="url" required /></label
+        ><label>Video URL<input name="videoUrl" type="url" /></label
+        ><label
+          >Ingredients, comma separated<textarea
+            name="ingredients"
+            required
+          ></textarea></label
+        ><label
+          >Instructions<textarea name="instructions" required></textarea></label
+        ><button class="btn btn-primary">Publish</button>
+      </form>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+    <script src="community.js"></script>
+  </body>
+</html>
