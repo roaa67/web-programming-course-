@@ -1,0 +1,674 @@
+.home {
+  --gold: #bc8527;
+  --block: #ededed;
+  --tile: #ededed;
+  --panel: #e3e3e3;
+  --serif: "Playfair Display", serif;
+  font:
+    1.28vw/1.85 "DM Sans",
+    sans-serif;
+  background: #f8f8f8;
+  color: #222;
+}
+.home.dark {
+  --gold: #e8b54f;
+  --block: #383b42;
+  --tile: #5b5e65;
+  --panel: #393c43;
+  background: #23262f;
+  color: #fff;
+}
+.home :is(h1, h2, h3, p) {
+  margin: 0;
+  letter-spacing: normal;
+  color: inherit;
+}
+.home :is(h1, h2, h3, .logo) {
+  font-family: var(--serif);
+  line-height: 1.48;
+}
+.home h2 {
+  font-size: 2.1vw;
+}
+.home h3 {
+  font-size: 1.4vw;
+  margin: 0.6vw 0;
+}
+.home small {
+  display: block;
+  font-size: 1.33vw;
+  color: var(--gold);
+  letter-spacing: 0.19vw;
+  margin-bottom: 1vw;
+}
+.home button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+.home img {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.home section:not(.cover),
+.home aside {
+  width: 88%;
+  margin: auto;
+}
+footer > div,
+footer nav,
+.arrows,
+aside {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 2.62vw;
+  letter-spacing: -0.12vw;
+}
+footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+}
+.cover {
+  height: 61.38vw;
+  background:
+    linear-gradient(#100b0788, #080504a8),
+    url(assets/plate11.webp) center 52% / cover;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  position: relative;
+  color: white;
+  padding-bottom: 2.3vw;
+  text-align: center;
+}
+.cover h1 {
+  font-size: 3.35vw;
+}
+.cover p {
+  font-size: 1.77vw;
+  margin-top: 1.1vw;
+}
+.cover a {
+  position: absolute;
+  bottom: 1.6vw;
+  font-size: 2.6vw;
+}
+#about {
+  display: grid;
+  grid-template-columns: 18% 26% 47%;
+  gap: 4.5%;
+  height: 37.3vw;
+  align-items: center;
+  padding-bottom: 4vw;
+}
+.stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+  line-height: 1.2;
+  font: 1.3vw var(--serif);
+  border: 0.3vw solid #e5b652;
+  height: 8.4vw;
+  clip-path: polygon(
+    0 0,
+    32% 0,
+    32% 9%,
+    68% 9%,
+    68% 0,
+    100% 0,
+    100% 100%,
+    68% 100%,
+    68% 91%,
+    32% 91%,
+    32% 100%,
+    0 100%
+  );
+}
+.stat strong {
+  font: 700 3.3vw "DM Sans";
+}
+#tiles,
+#services {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.9vw;
+}
+#tiles {
+  height: 29.3vw;
+}
+#tiles a {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+  font: 700 1.68vw var(--serif);
+}
+#tiles img {
+  position: absolute;
+  inset: 0;
+  filter: brightness(0.63);
+  transition: transform 0.4s;
+}
+#tiles a:hover img {
+  transform: scale(1.06);
+}
+#tiles span {
+  position: relative;
+  width: 86%;
+}
+#services {
+  height: 66.8vw;
+  padding: 8.6vw 0 6vw;
+  gap: 0 2.7vw;
+  grid-template-rows: repeat(3, 1fr);
+}
+#services h2 {
+  font-size: 1.85vw;
+}
+#services a {
+  text-align: center;
+  font-size: 0.94vw;
+  line-height: 1.55;
+}
+#services img {
+  width: 2.8vw;
+  height: 2.8vw;
+  margin: auto;
+}
+#services a:hover h3 {
+  color: var(--gold);
+}
+#faq {
+  height: 43.4vw;
+  display: grid;
+  grid-template-columns: 41% 55%;
+  gap: 4%;
+}
+#faq > img {
+  height: 34.4vw;
+}
+#faq small {
+  margin: 0 0 0.6vw;
+}
+#faq h2,
+#voices h2,
+#tour h2 {
+  font-size: 2.3vw;
+}
+details {
+  background: var(--block);
+  margin-top: 1.32vw;
+  padding: 1.05vw 1.7vw;
+  font-size: 1.1vw;
+  line-height: 1.6;
+}
+summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 1.22vw;
+  line-height: 2vw;
+}
+summary:after {
+  content: "⌄";
+  float: right;
+  font-size: 1.9vw;
+}
+details[open] summary {
+  margin-bottom: 0.9vw;
+}
+details[open] summary:after {
+  content: "›";
+}
+#voices {
+  height: 36.5vw;
+  position: relative;
+}
+.arrows {
+  position: absolute;
+  top: 3.4vw;
+  right: 0;
+  gap: 1.5vw;
+}
+.arrows button,
+footer nav a,
+#quotes u,
+#quotes em {
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  width: 2.35vw;
+  height: 2.35vw;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+#quotes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.8vw;
+  margin-top: 1.2vw;
+}
+#quotes a {
+  height: 18vw;
+  background: var(--tile);
+  padding: 1.65vw 4vw 1vw 9.5vw;
+  position: relative;
+  font-size: 1.1vw;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+#quotes img,
+#quotes em {
+  position: absolute;
+  left: 1.7vw;
+  top: 2vw;
+  width: 6vw;
+  height: 6vw;
+  border-radius: 50%;
+  object-position: center 30%;
+}
+#quotes b {
+  display: block;
+  font-size: 1.9vw;
+  line-height: 1.7;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#quotes div {
+  color: #eda913;
+  font-size: 1.4vw;
+}
+#quotes p {
+  margin-top: 0.85vw;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+#quotes u {
+  position: absolute;
+  top: 1.5vw;
+  right: 1.5vw;
+  width: 3.3vw;
+  height: 3.3vw;
+  font: bold 1.7vw var(--serif);
+  text-decoration: none;
+}
+#dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.65vw;
+  margin-top: 3.2vw;
+}
+#dots > * {
+  width: 0.85vw;
+  height: 0.85vw;
+  border-radius: 2vw;
+  background: #bbb;
+}
+#dots b {
+  width: 3vw;
+  background: var(--ink);
+}
+#tour {
+  height: 72.9vw;
+  position: relative;
+}
+#tour p {
+  margin-top: 1.2vw;
+}
+#slides {
+  position: absolute;
+  top: 21vw;
+  left: -6vw;
+  width: 100vw;
+  height: 43vw;
+  overflow: hidden;
+}
+#slides a:first-of-type {
+  position: absolute;
+  left: 31%;
+  width: 52%;
+  height: 36.6vw;
+}
+#slides strong {
+  position: absolute;
+  left: -12vw;
+  top: 8vw;
+  color: white;
+  font: 700 3.8vw var(--serif);
+  text-shadow: 0 2px 12px #000a;
+}
+.home:not(.dark) #slides strong {
+  color: #eee;
+  text-shadow: 0 1px 6px #0009;
+}
+#slides button {
+  position: absolute;
+  top: 11vw;
+  height: 30vw;
+  width: 35vw;
+  left: -26.5vw;
+  opacity: 0.67;
+}
+#slides button:last-of-type {
+  left: 92%;
+  top: 5vw;
+  height: 36vw;
+}
+#slides i {
+  position: absolute;
+  left: 8.5%;
+  right: 8%;
+  top: 29.5vw;
+  border-top: 1px solid currentColor;
+  pointer-events: none;
+}
+#slides i:before {
+  content: "";
+  position: absolute;
+  top: -0.29vw;
+  left: var(--pos);
+  width: 2.3vw;
+  height: 0.6vw;
+  background: currentColor;
+}
+.explore {
+  position: absolute;
+  left: 10%;
+  top: 34vw;
+  font: 2vw var(--serif);
+}
+.home aside {
+  width: 82.5%;
+  height: 13vw;
+  padding: 0 4.2vw;
+  background: var(--panel);
+  border-radius: 0.8vw 0.8vw 0 0;
+  font-size: 1.27vw;
+}
+aside b {
+  width: 58%;
+  font-weight: 600;
+}
+aside a {
+  color: var(--paper);
+  background: var(--ink);
+  padding: 0.6vw 1.6vw;
+}
+footer > div {
+  background: white;
+  color: #222;
+  height: 14.8vw;
+  padding: 0 5.5%;
+  font-size: 1.32vw;
+}
+footer > div a {
+  display: block;
+  line-height: 2.7;
+}
+footer > div:last-child {
+  background: #23262f;
+  color: white;
+  height: 6.7vw;
+  font-size: 1.55vw;
+}
+footer nav {
+  gap: 0.65vw;
+}
+footer nav a {
+  background: white;
+  color: #222;
+  width: 3.2vw;
+  height: 3.2vw;
+  font-size: 2vw;
+}
+footer > div nav a {
+  display: grid;
+  line-height: 1;
+}
+.home:not(.dark) #slides strong {
+  color: #a4a4a4;
+  text-shadow: 0 1px 3px #0002;
+}
+#slides strong {
+  max-width: 58vw;
+  line-height: 1.15;
+}
+.home aside {
+  height: 13vw;
+}
+@media (max-width: 760px) {
+  .home {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .logo {
+    font-size: 21px;
+  }
+  aside a {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+  .cover {
+    height: 540px;
+    padding: 60px 6% 0;
+  }
+  .cover h1 {
+    font-size: clamp(30px, 6vw, 44px);
+    line-height: 1.23;
+  }
+  .cover p {
+    font-size: 16px;
+    margin-top: 18px;
+  }
+  .cover a {
+    font-size: 32px;
+  }
+  .home h2,
+  #services h2,
+  #tour h2,
+  #faq h2,
+  #voices h2 {
+    font-size: 23px;
+    line-height: 1.3;
+  }
+  .home small {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+  #about,
+  #faq,
+  #services,
+  #tour,
+  #voices,
+  #tiles,
+  .home aside {
+    height: auto;
+    margin: 52px auto;
+    padding: 0;
+  }
+  #about {
+    grid-template-columns: 32% 62%;
+    gap: 20px 6%;
+  }
+  #about p {
+    grid-column: 1/-1;
+  }
+  #about h2 {
+    font-size: 19px;
+  }
+  .stat {
+    font-size: 11px;
+    height: 72px;
+    border-width: 2px;
+  }
+  .stat strong {
+    font-size: 26px;
+  }
+  #tiles,
+  #services {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  #tiles a {
+    height: 59vw;
+    font-size: 17px;
+  }
+  #services {
+    grid-template-rows: auto;
+    row-gap: 32px;
+  }
+  #services a {
+    font-size: 13px;
+  }
+  #services h3 {
+    font-size: 16px;
+    margin: 6px auto;
+  }
+  #services img {
+    width: 30px;
+    height: 30px;
+  }
+  #faq {
+    display: block;
+  }
+  #faq > img {
+    height: 64vw;
+    margin-bottom: 24px;
+  }
+  #faq h2,
+  #tour h2 {
+    margin: 10px 0 18px;
+  }
+  details,
+  summary {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  details {
+    padding: 14px;
+    margin-top: 9px;
+  }
+  summary:after {
+    font-size: 19px;
+  }
+  .arrows {
+    top: 0;
+    gap: 10px;
+  }
+  .arrows button,
+  footer > div nav a {
+    width: 30px;
+    height: 30px;
+    font-size: 17px;
+  }
+  #quotes {
+    display: block;
+    margin-top: 18px;
+  }
+  #quotes a {
+    display: block;
+    height: auto;
+    min-height: 195px;
+    padding: 20px 30px 18px 78px;
+    font-size: 13px;
+  }
+  #quotes a + a {
+    display: none;
+  }
+  #quotes b,
+  #quotes div {
+    font-size: 17px;
+  }
+  #quotes img,
+  #quotes em {
+    width: 45px;
+    height: 45px;
+    top: 22px;
+    left: 16px;
+  }
+  #quotes u {
+    width: 22px;
+    height: 22px;
+    font-size: 13px;
+    top: 10px;
+    right: 8px;
+  }
+  #dots > * {
+    height: 7px;
+    width: 7px;
+  }
+  #dots b {
+    width: 21px;
+  }
+  #tour {
+    padding-bottom: 64vw;
+  }
+  #slides {
+    top: auto;
+    bottom: 0;
+    height: 56vw;
+  }
+  #slides a:first-of-type {
+    height: 48vw;
+    left: 27%;
+    width: 60%;
+  }
+  #slides strong {
+    font-size: 6vw;
+    left: -16vw;
+  }
+  #slides i {
+    top: 35vw;
+  }
+  .explore {
+    font-size: 3.4vw;
+    top: 38vw;
+  }
+  .home aside {
+    width: 88%;
+    margin-bottom: 0;
+    display: grid;
+    gap: 18px;
+    padding: 22px;
+    font-size: 14px;
+    justify-items: start;
+  }
+  aside b {
+    width: 100%;
+  }
+  footer > div:first-child {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: auto;
+    font-size: 13px;
+    padding: 24px 6%;
+    gap: 14px;
+  }
+  footer .logo {
+    grid-column: 1/-1;
+  }
+  footer > div:last-child {
+    font-size: 11px;
+    height: 75px;
+    gap: 10px;
+  }
+}
+@media (min-width: 761px) {
+  .home aside {
+    height: 12.98vw;
+  }
+}
