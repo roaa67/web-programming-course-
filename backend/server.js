@@ -184,6 +184,7 @@ app.delete(
     res.json({ message: "Meal removed" });
   }),
 );
+require("./community")(app, asyncHandler, validId);
 app.use("/api", (req, res) =>
   res.status(404).json({ message: "API route not found" }),
 );
