@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Manage Recipes | Gather & Graze</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main class="page-wrap">
+      <div class="page-title">
+        <span class="eyebrow">YOUR RECIPE LIBRARY</span>
+        <h1>Manage the <em>menu.</em></h1>
+        <p>
+          Add a recipe, update the details or remove one from the collection.
+        </p>
+      </div>
+      <section class="manage-layout">
+        <form id="recipe-form" class="form-card">
+          <h2 id="form-heading">Add a recipe</h2>
+          <input type="hidden" id="recipe-id" /><label
+            >Recipe name<input id="r-name" required
+          /></label>
+          <div class="form-row">
+            <label
+              >Category<input
+                id="r-category"
+                required
+                placeholder="e.g. Vegetarian" /></label
+            ><label
+              >Cuisine / Area<input
+                id="r-area"
+                required
+                placeholder="e.g. Italian"
+            /></label>
+          </div>
+          <div class="form-row">
+            <label
+              >Cooking time (minutes)<input
+                id="r-time"
+                type="number"
+                min="1"
+                required /></label
+            ><label
+              >Difficulty<select id="r-difficulty">
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+              </select></label
+            >
+          </div>
+          <label>Chef name<input id="r-chef" maxlength="100" /></label
+          ><label
+            >Calories per serving<input
+              id="r-calories"
+              type="number"
+              min="0" /></label
+          ><label>Cooking video URL<input id="r-video" type="url" /></label
+          ><label>Image URL<input id="r-image" type="text" required /></label
+          ><label
+            >Ingredients (comma separated)<textarea
+              id="r-ingredients"
+              required
+              rows="2"
+            ></textarea></label
+          ><label
+            >Instructions<textarea
+              id="r-instructions"
+              required
+              rows="4"
+            ></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" id="save-recipe">
+              Save recipe</button
+            ><button class="btn btn-outline" type="button" id="cancel-edit">
+              Clear
+            </button>
+          </div>
+          <p id="form-message" role="status" class="form-message"></p>
+        </form>
+        <div>
+          <h2 class="list-heading">Current recipes</h2>
+          <div id="manage-list" class="manage-list"></div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
